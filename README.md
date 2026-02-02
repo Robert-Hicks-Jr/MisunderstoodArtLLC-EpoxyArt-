@@ -11,10 +11,10 @@ The goal of this project is to create a visually appealing, user-friendly websit
 ---
 
 ## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
+- Squarespace (website builder and hosting)
+- Squarespace templates and layout editor
+- Custom CSS (for styling enhancements)
+- Built-in Squarespace forms
 
 ---
 
